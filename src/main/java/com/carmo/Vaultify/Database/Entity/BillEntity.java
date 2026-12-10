@@ -32,10 +32,6 @@ public class BillEntity {
     @Column(name = "CURRENCY",nullable = false)
     private String currency;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "USER_ID")
-    private UsersEntity user;
-
     @OneToMany(mappedBy = "bill")
     private List<FinancingInstallmentsEntity> financingInstallments;
 

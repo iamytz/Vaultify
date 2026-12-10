@@ -44,9 +44,6 @@ public class InvestmentsEntity {
     @Column(name = "LAST_CONTRIBUTION_DATE",nullable = false)
     private LocalDate lastContributionDate;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "USER_ID")
-    private UsersEntity user;
 
 
 

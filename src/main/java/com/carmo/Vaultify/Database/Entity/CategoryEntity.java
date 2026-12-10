@@ -26,10 +26,6 @@ public class CategoryEntity {
     @Column(name = "TYPE",nullable = false)
     private String type;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "USER_ID")
-    private UsersEntity user;
-
     @OneToMany(mappedBy = "category")
     private List<FixedBillsEntity> fixedBills;
 
