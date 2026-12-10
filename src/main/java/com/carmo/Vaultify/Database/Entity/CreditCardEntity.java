@@ -35,10 +35,6 @@ public class CreditCardEntity {
     @Column(name = "DUE_DAY",nullable = false)  //dia de pagamento da fatura
     private LocalDate dueDay;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "USER_ID")
-    private UsersEntity user;
-
     @OneToMany(mappedBy = "creditCard")
     private List<CreditCardStatementEntity> creditCardStatements;
 

@@ -37,10 +37,6 @@ public class FinancingEntity {
     @Column(name = "START_DATE")
     private LocalDate startDate;
 
-    @ManyToOne(fetch = FetchType.LAZY)
-    @JoinColumn(name = "USER_ID",nullable = false)
-    private UsersEntity user;
-
     @OneToMany(mappedBy = "financing")
     private List<FinancingInstallmentsEntity> financingInstallments;
 
